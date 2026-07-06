@@ -1,0 +1,6 @@
+2026-07-06 18:34:18,880 [INFO] Sending Request to Testnet: BUY MARKET for 0.001 BTCUSDT at Price: None
+2026-07-06 18:34:19,381 [INFO] --- ORDER SUCCESS ---
+2026-07-06 18:34:19,391 [INFO] Response Received: OrderID 23734174 - Status: FILLED - ExecutedQty: 0.001
+2026-07-06 18:35:22,435 [INFO] Sending Request to Testnet: SELL LIMIT for 0.001 BTCUSDT at Price: 61500.0
+2026-07-06 18:35:22,936 [INFO] --- ORDER SUCCESS ---
+2026-07-06 18:35:22,937 [INFO] Response Received: OrderID 53617137 - Status: NEW - ExecutedQty: 0.000
